@@ -202,5 +202,9 @@ My goal isn't just to build a working application.
 I'm documenting the engineering decisions, architecture, and trade-offs throughout development to improve my understanding of desktop software engineering.
 
 ---
+## License
 
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
 Built by **Mohit Fegade**
